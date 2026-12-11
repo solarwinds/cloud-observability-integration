@@ -48,7 +48,7 @@ Azure function apps have built-in triggers for Event Hub. When the triggers are 
 - Go back to function app detail.
 - Select Configuration.
 - Add SWI_API_KEY environmental variable containing your API key obtained from SolarWinds portal.
-- Add SWI_OTEL_ENDPOINT environmental variable containing the URI of the telemetry endpoint: https://api.dc-01.cloud.solarwinds.com/v1/logs
+- Add SWI_OTEL_ENDPOINT environmental variable containing the logs endpoint URI for your data center, e.g. `https://logs.collector.na-01.cloud.solarwinds.com/v1/logs`
 - Save the function.
 
 ## Logs forwarding
