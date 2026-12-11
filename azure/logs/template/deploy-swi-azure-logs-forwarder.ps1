@@ -15,7 +15,7 @@
 param (
     [Parameter(mandatory)]
     $SwiApiKey,
-    $swiOtelEndpoint = " https://api.dc-01.cloud.solarwinds.com/v1/logs",
+    $swiOtelEndpoint = "https://logs.collector.na-01.cloud.solarwinds.com/v1/logs",
 
     $ResourceGroupLocation  = "eastus",
     $ResourceGroupName = "swi-logs",
